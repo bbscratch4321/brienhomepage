@@ -2,7 +2,8 @@
   "name": "brienbrown",
   "main": "src/index.js",
   "compatibility_date": "2026-12-23",
-  "workers_dev": true,
+  "workers_dev": false,
+  "preview_urls": false,
   "routes": [
     { "pattern": "brienbrown.com", "custom_domain": true },
     { "pattern": "www.brienbrown.com", "custom_domain": true }
