@@ -3,6 +3,10 @@
   "main": "src/index.js",
   "compatibility_date": "2026-12-23",
   "workers_dev": true,
+  "routes": [
+    { "pattern": "brienbrown.com", "custom_domain": true },
+    { "pattern": "www.brienbrown.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
