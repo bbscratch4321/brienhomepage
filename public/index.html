@@ -4,18 +4,176 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brien Brown</title>
-<meta name="description" content="Brien Brown, environmental professional in Seattle.">
+<meta name="description" content="Brien Brown is an environmental project manager in Seattle who untangles complicated problems and keeps people on the same page.">
+<meta name="theme-color" content="#0d182c">
 <style>
-body{margin:0;min-height:100vh;display:grid;align-content:center;padding:0 clamp(24px,10vw,160px);background:#f6f7f4;color:#1d2b26;font:18px/1.6 Georgia,serif;box-sizing:border-box}
-h1{font-size:clamp(40px,7vw,72px);line-height:1.1;margin:0 0 12px;font-weight:400}
-p{margin:0;color:#4a5b54}
-a{color:#1f5f4a}
+@font-face{font-family:Jost;src:url(jost.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--bg:#0d182c;--text:#b9c4d6;--cream:#f3ecdc;--gold:#e0a63a;--teal:#1d6f73;--line:#263550}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--text);font:400 19px/1.6 Jost,Futura,"Century Gothic",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{color:var(--cream);margin:0;font-weight:500;text-wrap:balance}
+h1{font-size:clamp(46px,6.4vw,80px);line-height:1;letter-spacing:-.02em}
+h2{font-size:clamp(30px,3.2vw,38px);line-height:1.12;letter-spacing:-.01em}
+h3{font-size:23px;line-height:1.2}
+p{margin:0 0 1em;max-width:60ch}p:last-child{margin-bottom:0}
+a{color:var(--gold);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:var(--cream)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.btn{display:inline-block;background:var(--gold);color:var(--bg);font:500 18px/1 Jost,Futura,sans-serif;padding:16px 30px;border:0;border-radius:999px;text-decoration:none;cursor:pointer;transition:background .15s}
+.btn:hover{background:var(--cream);color:var(--bg)}
+.wrap{max-width:1120px;margin:auto;padding:0 max(5vw,20px)}
+.two{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:20px 72px}
+section{padding:clamp(56px,7vw,96px) 0}
+.rule{border-top:1px solid var(--line)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+
+<style>
+header{--w:clamp(150px,24vw,330px);position:relative;overflow:hidden;min-height:min(100vh,860px);display:flex;flex-direction:column;padding-bottom:calc(var(--w)*.8)}
+header .wrap{width:100%;position:relative;z-index:1}
+nav{display:flex;flex-wrap:wrap;gap:0 28px;padding-top:24px}
+nav a{color:var(--cream);text-decoration:none;font-size:18px;padding:10px 0}nav a:hover{color:var(--gold)}
+.hi{margin:auto!important;padding-top:44px!important}
+.hi img{width:116px;height:116px;border-radius:50%;display:block;margin-bottom:26px}
+.hi p{font-size:clamp(20px,2vw,24px);line-height:1.45;margin:18px 0 28px;max-width:25em}
+.sun{position:absolute;width:clamp(130px,23vw,310px);aspect-ratio:1;border-radius:50%;background:var(--gold);right:9%;bottom:calc(var(--w)*.4)}
+.hills{position:absolute;left:0;bottom:-1px;width:100%;height:var(--w);display:block}
+@media(max-width:760px){header{min-height:0;padding-bottom:250px}.sun{bottom:60px}nav a:last-child{display:none}.hi{padding-top:28px!important}nav{gap:0 22px;padding-top:12px}}
+</style>
+<header>
+  <div class="wrap"><nav aria-label="Main"><a href="#about">About</a><a href="#working">Working with me</a><a href="#outside">Outside of work</a><a href="#hello">Say hello</a></nav></div>
+  <div class="wrap hi">
+    <img src="brien.jpg" width="116" height="116" alt="Brien smiling, wearing glasses, a tan jacket and a blue patterned shirt">
+    <h1>Hi, I'm Brien.</h1>
+    <p>I'm an environmental project manager in Seattle. I untangle complicated problems and keep the people involved on the same page.</p>
+    <a class="btn" href="#hello">Say hello</a>
+  </div>
+  <div class="sun"></div>
+  <svg class="hills" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 150C240 150 330 60 620 110S1060 200 1440 70V320H0Z" fill="#1d6f73"/>
+    <path d="M0 210C300 90 520 210 800 190S1220 90 1440 160V320H0Z" fill="#17555f"/>
+    <path d="M0 220C260 260 460 170 760 240S1200 250 1440 200V320H0Z" fill="#123b4c"/>
+    <path d="M0 290C320 220 620 320 900 285S1260 260 1440 290V320H0Z" fill="#0d182c"/>
+  </svg>
+</header>
+
 <main>
-<h1>Brien Brown</h1>
-<p>Environmental professional, Seattle. Full site coming soon.</p>
+<section id="about"><div class="wrap two">
+  <h2>A bit about me</h2>
+  <div>
+  <p>I spent 11 years as a consultant to the U.S. EPA. Much of that time went into figuring out what had happened at contaminated sites, and who was involved. I read a lot of old records and talked with a lot of attorneys, engineers, agencies, and tribal governments. They all needed something different.</p>
+  <p>My favorite part was solving the puzzle. It still is.</p>
+  </div>
+</div></section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 48px;margin-top:52px}
+.card svg{width:48px;height:48px;display:block;margin-bottom:18px}.card h3{margin-bottom:10px}
+.card p{font-size:18px}
+#working .two p{font-size:21px;line-height:1.5;color:var(--cream)}
+@media(max-width:860px){.cards{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="working" class="rule"><div class="wrap">
+  <div class="two"><h2>What it's like to work with me</h2><div>
+  <p>Over the years, clients kept coming back, and they sent colleagues my way. I think that comes from doing quality work and building relationships people can trust.</p>
+  </div></div>
+  <div class="cards">
+  <div class="card"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="24" r="16" fill="#2b8a8a"/><circle cx="31" cy="24" r="16" fill="#e0a63a" fill-opacity=".92"/></svg><h3>I listen first</h3><p>I want to know what you need. Then we figure it out together. The best solutions I've been part of came from people with different backgrounds and points of view working side by side.</p></div>
+  <div class="card"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 0Q48 24 24 48Q0 24 24 0Z" fill="#2b8a8a"/><circle cx="24" cy="24" r="6" fill="#e0a63a"/></svg><h3>I find a way</h3><p>Sometimes that means tracking down the right expert, or getting to work in a snowstorm. Sometimes it's a needle in a haystack: one elusive document in a mountain of old files. I keep digging.</p></div>
+  <div class="card"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M0 24A24 24 0 0 1 48 24Z" fill="#e0a63a"/><path d="M8 28A16 16 0 0 0 40 28Z" fill="#2b8a8a"/></svg><h3>I'm open with you</h3><p>You'll know where things stand, what I'm working on, and when something changes, even if the news isn't great. That's how trust gets built.</p></div>
+  </div>
+</div></section>
+
+<style>
+ul{list-style:none;margin:0 0 28px;padding:0}li{padding:0 0 16px}
+</style>
+<section id="background" class="rule"><div class="wrap two">
+  <h2>The short version</h2>
+  <div>
+  <ul>
+    <li>11 years consulting for the U.S. EPA with Booz Allen Hamilton, including time as a regional manager</li>
+    <li>Two years running COVID testing sites around Seattle, with a team of about 20</li>
+    <li>My own small resale business since 2022</li>
+    <li>A degree in Environmental Health from the University of Washington</li>
+  </ul>
+  <p>Want the full story? I'm happy to <a href="#hello">send my resume</a>, or you can <a href="https://www.linkedin.com/in/brien-brown-a3977373/">find me on LinkedIn</a>.</p>
+  </div>
+</div></section>
+
+<style>
+#outside .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:44px 80px;align-items:center}
+#outside h2{margin-bottom:22px}
+#cross{width:100%;max-width:310px;display:block;justify-self:center}
+@media(max-width:760px){#outside .wrap{grid-template-columns:minmax(0,1fr)}#cross{max-width:250px;justify-self:start}}
+</style>
+<section id="outside" class="rule"><div class="wrap">
+  <div>
+  <h2>Outside of work</h2>
+  <p>I scuba dive, snowboard, and play tennis, and I love seeing local music. I'm always up for exploring new places and eating anything that's new to me.</p>
+  <p>Then there's the crossword, which I do every day. It gets harder as the week goes on, so there's always a tougher one coming, and I get a little better along the way. Work is like that too: start with what you know, keep at it, and the hard parts begin to fill in.</p>
+  </div>
+  <svg id="cross" viewBox="0 0 304 354" aria-hidden="true"></svg>
+</div></section>
+
+<style>
+.wave{display:block;width:100%;height:clamp(60px,10vw,140px);margin-bottom:-1px}
+#hello{background:#123b4c;color:#d3dfe2;padding-top:40px}
+form{display:grid;gap:18px;margin-top:32px;max-width:560px}
+label{display:grid;gap:6px;font-size:18px;color:var(--cream)}
+input,textarea{font:400 18px/1.5 Jost,Futura,sans-serif;color:var(--cream);background:#0d2a3a;border:1px solid #7f9fa9;border-radius:8px;padding:11px 14px;width:100%}
+input:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:0;border-color:var(--gold)}
+textarea{min-height:140px;resize:vertical}
+form .btn{justify-self:start}
+.trap{position:absolute;left:-9999px}
+#note{color:var(--cream)}#note:empty{display:none}
+footer{background:#123b4c;color:#d3dfe2;font-size:17px;padding:0 0 32px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+</style>
+<svg class="wave" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60C300 -20 560 110 860 70S1260 0 1440 50V140H0Z" fill="#17555f"/><path d="M0 110C320 40 620 140 900 105S1260 60 1440 100V140H0Z" fill="#123b4c"/></svg>
+<section id="hello"><div class="wrap two">
+  <h2>What's next</h2>
+  <div>
+  <p>I'm looking for a team I can be part of for the long term. If you have environmental work that needs someone steady, curious, and easy to talk to, I'd love to hear about it.</p>
+  <form id="form" action="/api/contact" method="post">
+    <label for="name">Name<input id="name" name="name" autocomplete="name" maxlength="100" required></label>
+    <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" maxlength="200" required></label>
+    <label for="message">Message<textarea id="message" name="message" maxlength="5000" required></textarea></label>
+    <div class="trap" aria-hidden="true"><label for="website">Leave this empty<input id="website" name="website" tabindex="-1" autocomplete="off"></label></div>
+    <button class="btn" id="send">Send</button>
+    <p id="note" role="status"></p>
+  </form>
+  </div>
+</div></section>
 </main>
+<footer><div class="wrap"><span>Brien Brown, Seattle</span><a href="https://www.linkedin.com/in/brien-brown-a3977373/">LinkedIn</a></div></footer>
+
+<script>
+{
+  // Crossword: "." is no square, lower case is a square still to be filled in.
+  const rows=['FOOD..','...I..','TRAVEL','...E.O','.MUSIC','.....a','.....l'];
+  document.getElementById('cross').innerHTML=rows.map((r,y)=>[...r].map((c,x)=>{
+    if(c==='.')return'';
+    const empty=c!==c.toUpperCase(),next=c==='a',X=x*50+2,Y=y*50+2;
+    return `<rect x="${X}" y="${Y}" width="50" height="50" fill="${next?'#e0a63a':'#142444'}" stroke="#8496b5" stroke-width="1.5"/>`+
+      (empty?'':`<text x="${X+25}" y="${Y+34}" text-anchor="middle" font-family="Jost,sans-serif" font-size="27" font-weight="500" fill="#f3ecdc">${c}</text>`);
+  }).join('')).join('');
+
+
+  const form=document.getElementById('form'),note=document.getElementById('note'),send=document.getElementById('send');
+  form.addEventListener('submit',async e=>{
+    e.preventDefault();send.disabled=true;note.textContent='Sending...';
+    try{
+      const r=await fetch(form.action,{method:'POST',body:new FormData(form)});
+      const d=await r.json();
+      if(!r.ok||!d.ok)throw 0;
+      form.reset();note.textContent="Thanks, I got your message. I'll write back soon.";
+    }catch{note.textContent="Sorry, that didn't go through. Please try again, or find me on LinkedIn."}
+    send.disabled=false;
+  });
+}
+</script>
 </body>
 </html>
